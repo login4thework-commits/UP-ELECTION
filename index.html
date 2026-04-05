@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UP ELECTION 2027</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy-block">
+          <p class="eyebrow">Google Drive Assessment Console</p>
+          <h1>UP ELECTION 2027</h1>
+          <section class="headline-election-card" aria-label="2022 Uttar Pradesh Legislative Assembly election summary">
+            <div class="map-copy">
+              <p class="section-kicker">2022 Election Reference</p>
+              <h2>2022 Uttar Pradesh Legislative Assembly election</h2>
+            </div>
+            <div class="summary-table-wrap">
+              <table class="summary-table">
+                <tbody>
+                  <tr>
+                    <th>Election period</th>
+                    <td>10 February to 7 March 2022</td>
+                  </tr>
+                  <tr>
+                    <th>Result date</th>
+                    <td>10 March 2022</td>
+                  </tr>
+                  <tr>
+                    <th>Total seats</th>
+                    <td>403</td>
+                  </tr>
+                  <tr>
+                    <th>Majority mark</th>
+                    <td>202</td>
+                  </tr>
+                  <tr>
+                    <th>Turnout</th>
+                    <td>61.03%</td>
+                  </tr>
+                  <tr>
+                    <th>Chief Minister before</th>
+                    <td>Yogi Adityanath</td>
+                  </tr>
+                  <tr>
+                    <th>Chief Minister after</th>
+                    <td>Yogi Adityanath</td>
+                  </tr>
+                  <tr>
+                    <th>BJP</th>
+                    <td>255 seats, 38,051,721 votes, 41.29%</td>
+                  </tr>
+                  <tr>
+                    <th>SP</th>
+                    <td>111 seats, 29,543,934 votes, 32.06%</td>
+                  </tr>
+                  <tr>
+                    <th>BSP</th>
+                    <td>1 seat, 11,873,137 votes, 12.88%</td>
+                  </tr>
+                  <tr>
+                    <th>NDA alliance</th>
+                    <td>273 seats, 43.82%</td>
+                  </tr>
+                  <tr>
+                    <th>SP+ alliance</th>
+                    <td>125 seats, 36.60%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="headline-source">
+              Data source:
+              <a href="https://en.wikipedia.org/wiki/2022_Uttar_Pradesh_Legislative_Assembly_election" target="_blank" rel="noreferrer">
+                2022 Uttar Pradesh Legislative Assembly election - Wikipedia
+              </a>
+            </p>
+          </section>
+          <p class="hero-copy">
+            Review Form 20 coverage and preliminary report availability by
+            assembly seat across 2022, 2024, and report references.
+          </p>
+          <div class="hero-tags">
+            <span class="hero-tag">Assembly Tracking</span>
+            <span class="hero-tag">Form 20 Coverage</span>
+            <span class="hero-tag">Report Access</span>
+          </div>
+        </div>
+        <div class="hero-visuals">
+          <div class="hero-stats" id="hero-stats"></div>
+          <section class="map-panel" aria-label="2022 Uttar Pradesh Legislative Assembly election reference">
+            <article class="map-card">
+              <div class="map-copy">
+                <p class="section-kicker">State Map</p>
+                <h2>Result Map 2022</h2>
+                <p class="detail-note">
+                  Assembly result map shown as a visual reference for the dashboard.
+                </p>
+              </div>
+              <div class="up-map-wrap">
+                <img
+                  class="up-map-image"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/2022_Uttar_Pradesh_Legislative_Assembly_Election_Result_Map.svg/960px-2022_Uttar_Pradesh_Legislative_Assembly_Election_Result_Map.svg.png"
+                  alt="2022 Uttar Pradesh Legislative Assembly Election Result Map"
+                />
+              </div>
+              <div class="map-focus-card">
+                <h3>Map Source</h3>
+                <p class="detail-note">
+                  Source:
+                  <a href="https://commons.wikimedia.org/wiki/File:2022_Uttar_Pradesh_Legislative_Assembly_Election_Result_Map.svg" target="_blank" rel="noreferrer">
+                    Wikimedia Commons
+                  </a>
+                </p>
+                <p class="detail-note">
+                  Author: Rohitsetthachok. License: CC BY-SA 4.0.
+                </p>
+              </div>
+            </article>
+          </section>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="tabs-card">
+          <div class="mobile-assembly-panel">
+            <div class="panel-controls">
+              <label for="assembly-select-mobile">Select Assembly</label>
+              <select id="assembly-select-mobile" class="assembly-select"></select>
+            </div>
+            <div id="mobile-assembly-content" class="panel-content"></div>
+          </div>
+
+          <div class="tab-list" role="tablist" aria-label="Election reports tabs">
+            <button class="tab-button active" data-tab="2022" role="tab" aria-selected="true">
+              Form 20 Analysis 2022
+            </button>
+            <button class="tab-button" data-tab="2024" role="tab" aria-selected="false">
+              Form 20 Analysis 2024
+            </button>
+            <button class="tab-button" data-tab="report" role="tab" aria-selected="false">
+              Priliminary Reports
+            </button>
+          </div>
+
+          <div class="tab-panel active" data-panel="2022" role="tabpanel">
+            <div class="panel-controls">
+              <label for="assembly-select-2022">Select Assembly</label>
+              <select id="assembly-select-2022" class="assembly-select"></select>
+            </div>
+            <div id="panel-content-2022" class="panel-content"></div>
+          </div>
+
+          <div class="tab-panel" data-panel="2024" role="tabpanel" hidden>
+            <div class="panel-controls">
+              <label for="assembly-select-2024">Select Assembly</label>
+              <select id="assembly-select-2024" class="assembly-select"></select>
+            </div>
+            <div id="panel-content-2024" class="panel-content"></div>
+          </div>
+
+          <div class="tab-panel" data-panel="report" role="tabpanel" hidden>
+            <div class="panel-controls">
+              <label for="assembly-select-report">Select Assembly</label>
+              <select id="assembly-select-report" class="assembly-select"></select>
+            </div>
+            <div id="panel-content-report" class="panel-content"></div>
+          </div>
+        </section>
+
+        <section class="overview-card">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Coverage Overview</p>
+              <h2>Assembly Dataset Snapshot</h2>
+            </div>
+            <p class="section-note">
+              Availability is based on the file references provided for each
+              assembly.
+            </p>
+          </div>
+          <div class="overview-filters">
+            <div class="filter-field">
+              <label for="coverage-search">Search Assembly</label>
+              <input id="coverage-search" type="text" placeholder="Type AC no. or assembly name" />
+            </div>
+            <div class="filter-field">
+              <label for="coverage-filter-2022">2022 Form 20</label>
+              <select id="coverage-filter-2022">
+                <option value="all">All</option>
+                <option value="available">Available only</option>
+                <option value="missing">Missing only</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="coverage-filter-2024">2024 Form 20</label>
+              <select id="coverage-filter-2024">
+                <option value="all">All</option>
+                <option value="available">Available only</option>
+                <option value="missing">Missing only</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="coverage-filter-report">Priliminary Reports</label>
+              <select id="coverage-filter-report">
+                <option value="all">All</option>
+                <option value="available">Available only</option>
+                <option value="missing">Missing only</option>
+              </select>
+            </div>
+          </div>
+          <div id="coverage-grid" class="coverage-grid"></div>
+          <p id="coverage-results-count" class="results-count"></p>
+          <div id="mobile-coverage-cards" class="mobile-coverage-cards"></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>AC No.</th>
+                  <th>Assembly</th>
+                  <th>2022 Form 20</th>
+                  <th>2024 Form 20</th>
+                  <th>Report</th>
+                </tr>
+              </thead>
+              <tbody id="dataset-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
